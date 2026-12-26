@@ -26,9 +26,10 @@ color_to_num() {
     esac
 }
 
-# get distance between two positions
+# distance between two positions
 distance() {
     d=$(($2 - $1))
+    # if  is negative or zero, wrap around the 6-color wheel
     if [ "$d" -le 0 ]; then
         d=$((d + 6))
     fi
