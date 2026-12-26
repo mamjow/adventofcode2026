@@ -1,0 +1,7 @@
+{
+  "files.eol": "\n",
+  "[shellscript]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "foxundermoon.shell-format"
+  }
+}
